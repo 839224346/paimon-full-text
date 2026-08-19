@@ -1,0 +1,29 @@
+Cargo.toml
+  s_f185ee73d09ed8::t_e7d927d70af025 31
+core/Cargo.toml
+  s_f185ee73d09ed8::t_76f39fe09d2c2f 29
+core/src/tokenizer.rs
+  s_f185ee73d09ed8::t_c160973352fd7a 206
+  s_f185ee73d09ed8::t_ee3d8abc5cd8df 32
+core/src/index.rs
+  s_f185ee73d09ed8::t_714b21dbc9fa62 369
+  s_f185ee73d09ed8::t_5eb4e9fc1b8932 26
+  s_f185ee73d09ed8::t_ce3e763074e5de 785-873
+  s_f185ee73d09ed8::t_0065503507b105 418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "79fcfb969cfc25ddb389f763d2b41cf99495c6e7",
+  "prompts": {},
+  "sessions": {
+    "s_f185ee73d09ed8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3ed05f06-943c-41a0-ba3a-b61280dec23f",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "yiwang51 <yiwang51@trip.com>"
+    }
+  }
+}
