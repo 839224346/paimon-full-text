@@ -1,0 +1,26 @@
+Cargo.lock
+  ai_agent 941
+Cargo.toml
+  s_b8675a3ea25324::t_64d4323b87326f 31
+core/src/index.rs
+  s_b8675a3ea25324::t_64d4323b87326f 26-27,405,557,560-562,566-568,572-574,578-580,605,620,623,627-648,840,1663-1939
+  s_b8675a3ea25324::t_cae58856d0950f 1940
+core/Cargo.toml
+  s_b8675a3ea25324::t_64d4323b87326f 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "20e6c6ee1acd35a032b16988f544fc11aab20d14",
+  "prompts": {},
+  "sessions": {
+    "s_b8675a3ea25324": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13020df9-99cc-475a-9f40-100ed9e6c387",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "yiwang51 <yiwang51@trip.com>"
+    }
+  }
+}
