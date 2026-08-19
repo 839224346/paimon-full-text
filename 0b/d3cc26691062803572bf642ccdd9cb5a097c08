@@ -1,0 +1,19 @@
+core/src/tokenizer.rs
+  s_b8675a3ea25324::t_dc8e23e8436961 184-186,189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "0bd3cc26691062803572bf642ccdd9cb5a097c08",
+  "prompts": {},
+  "sessions": {
+    "s_b8675a3ea25324": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13020df9-99cc-475a-9f40-100ed9e6c387",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "yiwang51 <yiwang51@trip.com>"
+    }
+  }
+}
