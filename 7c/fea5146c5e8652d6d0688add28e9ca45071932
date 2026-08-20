@@ -1,0 +1,32 @@
+core/src/tokenizer.rs
+  s_b8675a3ea25324::t_3a5b6933b8849b 105-107
+  s_b8675a3ea25324::t_8f7017d9b9de15 43-44
+  s_b8675a3ea25324::t_942f6fe6373b49 65
+  s_b8675a3ea25324::t_09edd52890af42 179-191
+core/Cargo.toml
+  s_b8675a3ea25324::t_d32e12bcbb755f 28
+core/src/index.rs
+  s_b8675a3ea25324::t_697f3817d2e07d 543-654
+  s_b8675a3ea25324::t_29386783b2fc37 1744-1795
+  s_b8675a3ea25324::t_80a0b53fc0edd8 25
+  s_b8675a3ea25324::t_9e232a4ba02f72 420-423
+  s_b8675a3ea25324::t_f7a9193f3ab85a 43-44
+Cargo.toml
+  s_b8675a3ea25324::t_fab09438773f8b 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "7cfea5146c5e8652d6d0688add28e9ca45071932",
+  "prompts": {},
+  "sessions": {
+    "s_b8675a3ea25324": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13020df9-99cc-475a-9f40-100ed9e6c387",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "yiwang51 <yiwang51@trip.com>"
+    }
+  }
+}
