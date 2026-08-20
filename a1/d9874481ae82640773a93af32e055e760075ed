@@ -1,0 +1,25 @@
+core/src/index.rs
+  s_b8675a3ea25324::t_64d4323b87326f 26-27,405,557,560-562,566-568,572-574,578-580,605,620,623,627-647,844,1667-1943
+  s_b8675a3ea25324::t_7014d9ed5ab630 648-652
+  s_b8675a3ea25324::t_cae58856d0950f 1944
+Cargo.toml
+  s_b8675a3ea25324::t_64d4323b87326f 31
+core/Cargo.toml
+  s_b8675a3ea25324::t_64d4323b87326f 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "a1d9874481ae82640773a93af32e055e760075ed",
+  "prompts": {},
+  "sessions": {
+    "s_b8675a3ea25324": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13020df9-99cc-475a-9f40-100ed9e6c387",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": null
+    }
+  }
+}
