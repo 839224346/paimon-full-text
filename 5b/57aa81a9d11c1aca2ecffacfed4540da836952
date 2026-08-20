@@ -1,0 +1,49 @@
+core/src/index.rs
+  s_b8675a3ea25324::t_dfdca8c5b41107 420
+  s_b8675a3ea25324::t_47249ec94e0403 1882-1945
+  s_b8675a3ea25324::t_0ec28b2eb1ed99 494,509,512,516-541
+  s_b8675a3ea25324::t_697f3817d2e07d 546-657
+  s_b8675a3ea25324::t_9e232a4ba02f72 423-426
+  s_b8675a3ea25324::t_5eb375a4d5b311 26-27
+  s_b8675a3ea25324::t_a5a93a90b9a7c0 1667-1829
+  s_b8675a3ea25324::t_9c7089cd183ae3 28
+  s_b8675a3ea25324::t_f7a9193f3ab85a 44-45
+  s_b8675a3ea25324::t_89f04dedd63288 371
+  s_b8675a3ea25324::t_a973d5921f6074 405
+  s_b8675a3ea25324::t_29386783b2fc37 1830-1881
+  s_b8675a3ea25324::t_18aeea6e5707c5 801-883
+  s_b8675a3ea25324::t_ac4ae1366c60a3 393-404,406-413,483-493,495-508,510-511,513-515,542-545,658-797
+  s_b8675a3ea25324::t_80a0b53fc0edd8 25
+core/Cargo.toml
+  s_b8675a3ea25324::t_d32e12bcbb755f 28
+  s_b8675a3ea25324::t_3112555b2dfc52 30
+  s_b8675a3ea25324::t_44f1dfb40b4c85 29
+Cargo.toml
+  s_b8675a3ea25324::t_a56fc955dc1734 31
+  s_b8675a3ea25324::t_d2d4d88c0fa0a9 32
+  s_b8675a3ea25324::t_fab09438773f8b 30
+core/src/tokenizer.rs
+  s_b8675a3ea25324::t_09edd52890af42 180-192
+  s_b8675a3ea25324::t_8f7017d9b9de15 44-45
+  s_b8675a3ea25324::t_2de01e888267d0 32
+  s_b8675a3ea25324::t_fda165a26e3e74 206
+  s_b8675a3ea25324::t_942f6fe6373b49 66
+  s_b8675a3ea25324::t_ac4ae1366c60a3 42-43,65,103-105,167-178
+  s_b8675a3ea25324::t_3a5b6933b8849b 106-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.40-trip",
+  "base_commit_sha": "5b57aa81a9d11c1aca2ecffacfed4540da836952",
+  "prompts": {},
+  "sessions": {
+    "s_b8675a3ea25324": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "13020df9-99cc-475a-9f40-100ed9e6c387",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": null
+    }
+  }
+}
